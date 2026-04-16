@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University of Excellence | Official Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <span class="text-3xl mr-2">🎓</span>
+                    <span class="font-bold text-xl text-gray-800">University of Excellence</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-indigo-600 transition">Home</a>
+                    <a href="#courses" class="text-gray-600 hover:text-indigo-600 transition">Courses</a>
+                    <a href="#activities" class="text-gray-600 hover:text-indigo-600 transition">Activities</a>
+                    <a href="#scholarships" class="text-gray-600 hover:text-indigo-600 transition">Scholarships</a>
+                    <a href="#testimonials" class="text-gray-600 hover:text-indigo-600 transition">Testimonials</a>
+                    <a href="#elections" class="text-gray-600 hover:text-indigo-600 transition">Elections</a>
+                </div>
+                <a href="login.html" class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-700 transition shadow-md">
+                    Student Portal
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold mb-4">Welcome to University of Excellence</h1>
+            <p class="text-xl mb-8">Shaping Futures, Building Leaders, Creating Excellence Since 1965</p>
+            <a href="login.html" class="bg-white text-indigo-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition shadow-lg inline-block">
+                Access Student Portal →
+            </a>
+        </div>
+    </section>
+
+    <!-- Available Courses -->
+    <section id="courses" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">📚 Our Programs</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6 card-hover transition shadow-md">
+                    <div class="text-4xl mb-3">💻</div>
+                    <h3 class="text-xl font-bold mb-2">Computer Science</h3>
+                    <p class="text-gray-600">AI, Machine Learning, Cybersecurity, and Software Engineering</p>
+                </div>
+                <div class="bg-gradient-to-br from-green-50 to-teal-50 rounded-xl p-6 card-hover transition shadow-md">
+                    <div class="text-4xl mb-3">📊</div>
+                    <h3 class="text-xl font-bold mb-2">Business Administration</h3>
+                    <p class="text-gray-600">Finance, Marketing, Entrepreneurship, and Management</p>
+                </div>
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl p-6 card-hover transition shadow-md">
+                    <div class="text-4xl mb-3">🔬</div>
+                    <h3 class="text-xl font-bold mb-2">Engineering</h3>
+                    <p class="text-gray-600">Mechanical, Electrical, Civil, and Biomedical Engineering</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Activities -->
+    <section id="activities" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">🎉 Campus Activities</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="text-4xl mb-2">⚽</div>
+                    <h3 class="font-semibold">Sports Tournaments</h3>
+                    <p class="text-sm text-gray-500">Annual inter-college championships</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl mb-2">🎭</div>
+                    <h3 class="font-semibold">Cultural Fest</h3>
+                    <p class="text-sm text-gray-500">Music, dance, and drama events</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl mb-2">💡</div>
+                    <h3 class="font-semibold">Hackathons</h3>
+                    <p class="text-sm text-gray-500">24-hour coding competitions</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl mb-2">🌍</div>
+                    <h3 class="font-semibold">Debate Club</h3>
+                    <p class="text-sm text-gray-500">National and international MUNs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scholarships -->
+    <section id="scholarships" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">💰 Scholarships & Financial Aid</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="border-2 border-yellow-400 rounded-xl p-6 bg-yellow-50">
+                    <h3 class="text-xl font-bold mb-2">🏆 Merit Scholarship</h3>
+                    <p class="text-gray-600">Up to 100% tuition fee waiver for top performers</p>
+                    <p class="text-sm text-yellow-600 mt-2">Criteria: 90%+ in previous degree</p>
+                </div>
+                <div class="border-2 border-blue-400 rounded-xl p-6 bg-blue-50">
+                    <h3 class="text-xl font-bold mb-2">🤝 Need-Based Aid</h3>
+                    <p class="text-gray-600">Financial assistance for deserving students</p>
+                    <p class="text-sm text-blue-600 mt-2">Income-based assessment</p>
+                </div>
+                <div class="border-2 border-green-400 rounded-xl p-6 bg-green-50">
+                    <h3 class="text-xl font-bold mb-2">🌍 International Excellence</h3>
+                    <p class="text-gray-600">For outstanding international students</p>
+                    <p class="text-sm text-green-600 mt-2">Separate application required</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Testimonials -->
+    <section id="testimonials" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">💬 Student Testimonials</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-6 shadow-md">
+                    <div class="text-yellow-400 text-2xl mb-2">★★★★★</div>
+                    <p class="text-gray-600 mb-4">"The faculty and infrastructure are world-class. The voting system made student elections transparent and fair."</p>
+                    <div class="font-semibold">- Sarah Johnson</div>
+                    <div class="text-sm text-gray-500">Computer Science, 2024</div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-md">
+                    <div class="text-yellow-400 text-2xl mb-2">★★★★★</div>
+                    <p class="text-gray-600 mb-4">"Best decision of my life! The scholarships and career support helped me land my dream job."</p>
+                    <div class="font-semibold">- Michael Chen</div>
+                    <div class="text-sm text-gray-500">Business, 2023</div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-md">
+                    <div class="text-yellow-400 text-2xl mb-2">★★★★★</div>
+                    <p class="text-gray-600 mb-4">"The campus life is amazing! From hackathons to cultural fests, there's always something happening."</p>
+                    <div class="font-semibold">- Priya Patel</div>
+                    <div class="text-sm text-gray-500">Engineering, 2025</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Elections Section -->
+    <section id="elections" class="py-16 bg-gradient-to-r from-indigo-600 to-purple-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="text-5xl mb-4">🗳️</div>
+            <h2 class="text-3xl font-bold mb-4">Student Government Elections 2025</h2>
+            <p class="text-xl mb-6">Your Voice, Your Choice, Your Future Leaders</p>
+            <div class="grid md:grid-cols-3 gap-6 mb-8 max-w-3xl mx-auto">
+                <div class="bg-white bg-opacity-20 rounded-lg p-4">
+                    <div class="text-2xl font-bold">3+</div>
+                    <div>Leadership Positions</div>
+                </div>
+                <div class="bg-white bg-opacity-20 rounded-lg p-4">
+                    <div class="text-2xl font-bold">100%</div>
+                    <div>Digital Voting</div>
+                </div>
+                <div class="bg-white bg-opacity-20 rounded-lg p-4">
+                    <div class="text-2xl font-bold">Real-time</div>
+                    <div>Results Tracking</div>
+                </div>
+            </div>
+            <a href="login.html" class="bg-white text-indigo-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition shadow-lg inline-block">
+                Vote Now →
+            </a>
+            <p class="text-sm mt-4 opacity-90">Only @university.edu emails accepted | One vote per position</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 University of Excellence. All rights reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">Empowering students through education and democratic participation</p>
+        </div>
+    </footer>
+</body>
+</html>
